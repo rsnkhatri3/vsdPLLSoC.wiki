@@ -72,7 +72,31 @@ Similarly, settling time can be measured  by observing the output in oscilloscop
 
 
 After taking the above measurements the VCO gain can be determined using the following relationship.
+
+
+![](https://github.com/rsnkhatri3/pllsoc/blob/main/images/vco_gain.png)
+
+
  
 In certain applications it may be necessary to determine VCO non-linearity, this can be determined by taking incremental measurements of the VCO gain between the points V1 and V2.
 
 
+![](https://github.com/rsnkhatri3/pllsoc/blob/main/images/vco_linearity.png)
+
+
+
+# PLL
+
+![](https://github.com/rsnkhatri3/pllsoc/blob/main/images/pll.png)
+
+
+# SoC Package
+
+![](https://github.com/rsnkhatri3/pllsoc/blob/main/images/soc_package.png)
+
+
+# IO and PG PAD cells
+
+![](https://github.com/rsnkhatri3/pllsoc/blob/main/images/pads.png)  
+
+![](https://github.com/rsnkhatri3/pllsoc/blob/main/images/io_pg_cells.png)

@@ -120,4 +120,37 @@ To perform the above mentioned operation we follow the below mentioned steps:
 
 3. Inside the src directory place .lef files of all the IO and Periphery PAD cells used, the PLL IP to be tested and the Power on Reset circuit used.
 
-                     
+                     avsdpll_1v8.lef
+
+                     simple_por.lef
+
+                     sky130_fd_io__top_gpiov2.lef
+
+                     sky130_fd_io__top_ground_hvc_wpad.lef
+
+                     sky130_fd_io__top_ground_lvc_wpad.lef
+
+                     sky130_fd_io__top_power_hvc_wpad.lef
+
+                     sky130_fd_io__top_power_lvc_wpad.lef
+
+4. Also, place the verilog files with extension .blackbox.v  present in the SKY130 IO and Periphery PAD cells library. For PLL IP to be tested and the 
+   
+   Power on Reset circuit used, the verilog files with only the input output port description is placed.
+
+                    avsdpll_1v8.v
+
+                    simple_por.blackbox.v
+
+                    sky130_fd_io__top_gpiov2.blackbox.v
+
+                    sky130_fd_io__top_ground_hvc_wpad.blackbox.v
+
+                    sky130_fd_io__top_ground_lvc_wpad.blackbox.v
+
+                    sky130_fd_io__top_power_hvc_wpad.blackbox.v
+
+                    sky130_fd_io__top_power_lvc_wpad.blackbox.v
+
+   Above mentioned files are present under pllsoc/openlane/verilog.
+

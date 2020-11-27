@@ -6,20 +6,9 @@
 
 
 
-Here, we are testing the PLL with crystal oscillator which is present outside the SoC and it gives most realistic test approach.
-The crystal of particular frequency (here, 5Mhz) is connected to the crystal oscillator pads with two trimming capacitors (C1  and  C2 ) connected as above in schematic.
-The crystal manufacturer specifies the value of load capacitance for the crystal. The formula of load capacitance is given by
-
-   ![](https://github.com/rsnkhatri3/pllsoc/blob/main/images/C_load.png)    -equation 1
+Here, we are testing the PLL with reference clock generated from Pulse generator which is present outside the SoC.
 
 
-Cin and Cout are the inverter capacitances present in crystal oscillator circuit. Similarly, pcb stray capacitances are also considered.
-For different Cload values we get different frequency at the output of crystal oscillator. So, for particular value of frequency, corresponding  C1  and  C2  are calculated from above formula.
-Output frequency of crystal oscillator is increased by decreasing the value of Cload which in turn is done by lowering the value of C1  and  C2 . Similarly, output frequency of crystal oscillator is decreased by increasing the value of Cload which in turn is done by increasing  the value of C1  and  C2 .
-
-The output frequency of oscillator varied through C1  and  C2  is fed to the PLL and its output is applied to oscilloscope.
-
-With the particular crystal (here, 5MHz) used we can test the PLL in certain range of frequencies only, as specified in the datasheet.
 
 # Procedure:
  

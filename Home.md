@@ -47,3 +47,32 @@ Let, N = 5 for below figure,
 
 ![](https://github.com/rsnkhatri3/pllsoc/blob/main/images/pll_locking.png)
 
+
+# For Settling Time
+
+
+Similarly, settling time can be measured  by observing the output in oscilloscope. Here, Tlock is the settling time for the observed frequency.  After Tlock , the PLL is phase locked.
+
+
+
+# For VCO linearity and gain 
+
+
+1. EN_CP  is made LOW and EN_VCO  is made HIGH. 
+
+2. VCO control voltage is applied at  VCO_IN.
+
+3.  A voltage V1 is forced onto the  VCO_IN. 
+
+4. After settling, the corresponding output frequency F1 of the VCO is measured at pin5 from oscilloscope. 
+
+5. A higher voltage V2 is then forced onto the pin4. 
+
+6. After settling, the corresponding output frequency F2 of the VCO is measured.
+
+
+After taking the above measurements the VCO gain can be determined using the following relationship.
+ 
+In certain applications it may be necessary to determine VCO non-linearity, this can be determined by taking incremental measurements of the VCO gain between the points V1 and V2.
+
+

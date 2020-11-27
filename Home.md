@@ -99,3 +99,25 @@ The PAD cells used are listed below:
 
 
 ![](https://github.com/rsnkhatri3/pllsoc/blob/main/images/io_pg_cells.png)
+
+
+
+For developing the SoC, we use opensource flow Openlane. Here, we have done till synthesis and floorplannnig through Openlane. 
+
+To perform the above mentioned operation we follow the below mentioned steps:
+
+
+1. Create a folder with the name of top level verilog file in design directory.
+               
+                      cd vsdflow/work/tools/openlane_working_dir/openlane/designs
+
+                      mkdir pll_soc
+2. Again create a new folder src inside pll_soc
+                      
+                      cd pll_soc
+                      
+                      mkdir src
+
+3. Inside the src directory place .lef files of all the IO and Periphery PAD cells used, the PLL IP to be tested and the Power on Reset circuit used.
+
+                     

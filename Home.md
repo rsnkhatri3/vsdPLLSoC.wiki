@@ -76,16 +76,26 @@ In certain applications it may be necessary to determine VCO non-linearity, this
 
 # PLL
 
+The PLL IP  to be tested is considered as the one given in figure below:
+
 ![](https://github.com/rsnkhatri3/pllsoc/blob/main/images/pll.png)
 
 
 # SoC Package
+
+The SoC package used for testing of PLL IP is SOIC-24 shown below:
 
 ![](https://github.com/rsnkhatri3/pllsoc/blob/main/images/soc_package.png)
 
 
 # IO and PG PAD cells
 
+Here, we are using the SKY130 IO and Periphery PAD cells for developing the SoC package. The PAD cells used are shown below and also a table for their reason of use.
+
 ![](https://github.com/rsnkhatri3/pllsoc/blob/main/images/pads.png)  
+
+
+The PAD cells used are listed below:
+
 
 ![](https://github.com/rsnkhatri3/pllsoc/blob/main/images/io_pg_cells.png)

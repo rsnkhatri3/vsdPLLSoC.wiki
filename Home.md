@@ -172,7 +172,7 @@ To perform the above mentioned operation we follow the below mentioned steps:
 
 
 
-       This will create `config.tcl` file with default settings. We then modify the file with required configuration variables that can be seen from 
-       [here](https://github.com/rsnkhatri3/pllsoc/blob/main/openlane/config.tcl). The information about configuration variables can be found [here] 
-       (https://github.com/efabless/openlane/blob/master/configuration/README.md). We have basically pointed the location of verilog and lef files 
-       present in src directory in config.tcl.          
+This will create `config.tcl` file with default settings. We then modify the file with required configuration variables that can be seen from 
+[here](https://github.com/rsnkhatri3/pllsoc/blob/main/openlane/config.tcl). The information about configuration variables can be found [here] 
+(https://github.com/efabless/openlane/blob/master/configuration/README.md). We have basically pointed the location of verilog and lef files 
+present in src directory in config.tcl.          

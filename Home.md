@@ -109,7 +109,7 @@ To perform the above mentioned operation we follow the below mentioned steps:
 
 1. Create a folder with the name of top level verilog file in design directory.
                
-                      cd vsdflow/work/tools/openlane_working_dir/openlane/designs
+                      cd vsdflow/work/tools/openlane_working_dir/openlane/designs/
 
                       mkdir pll_soc
 2. Again create a new folder src inside pll_soc
@@ -158,4 +158,21 @@ To perform the above mentioned operation we follow the below mentioned steps:
 
    Above mentioned files are present under pllsoc/openlane/verilog.
 
-5. Now, go to the terminal 
+5. Now, we have to add a config.tcl file in pll_soc directory. So, go to the terminal and run the following:
+
+                    cd vsdflow/work/tools/openlane_working_dir/openlane/
+                    
+      and execute:
+
+                    export PDK_ROOT=<absolute path to where skywater-pdk and open_pdks reside>
+
+                    docker run -it -v $(pwd):/openLANE_flow -v $PDK_ROOT:$PDK_ROOT -e PDK_ROOT=$PDK_ROOT -u $(id -u $USER):$(id -g $USER) openlane:rc2
+
+                     ./flow.tcl -design pll_soc -init_design_config   
+
+
+
+       This will create `config.tcl` file with default settings. We then modify the file with required configuration variables that can be seen from 
+       [here](https://github.com/rsnkhatri3/pllsoc/blob/main/openlane/config.tcl). The information about configuration variables can be found [here] 
+       (https://github.com/efabless/openlane/blob/master/configuration/README.md). We have basically pointed the location of verilog and lef files 
+       present in src directory in config.tcl.          

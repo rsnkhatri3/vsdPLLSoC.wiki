@@ -134,9 +134,13 @@ To perform the above mentioned operation we follow the below mentioned steps:
 
                      sky130_fd_io__top_power_lvc_wpad.lef
 
-4. Also, place the verilog files with extension .blackbox.v  present in the SKY130 IO and Periphery PAD cells library. For PLL IP to be tested and the 
+4. Place the top level verilog file pll_soc.v in the src directory.
+
+   Also, place the verilog files with extension .blackbox.v  present in the SKY130 IO and Periphery PAD cells library. For PLL IP to be tested and the 
    
    Power on Reset circuit used, the verilog files with only the input output port description is placed.
+
+                    pll_soc.v
 
                     avsdpll_1v8.v
 
@@ -154,3 +158,4 @@ To perform the above mentioned operation we follow the below mentioned steps:
 
    Above mentioned files are present under pllsoc/openlane/verilog.
 
+5. Now, go to the terminal 

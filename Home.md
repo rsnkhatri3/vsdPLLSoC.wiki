@@ -104,7 +104,13 @@ The PAD cells used are listed below:
 
 For developing the SoC, we use opensource flow Openlane. Here, we have done till synthesis and floorplannnig through Openlane. 
 
-To perform the above mentioned operation we follow the below mentioned steps:
+To perform the above mentioned operation, we use verilog blackbox technique. Here, we consider the IO and Periphery cells used, PLL IP to be tested and 
+
+the Power on Reset circuit as a black box. For this we use their .lef and verilog files containing only the input output port description.
+
+
+
+we follow the below mentioned steps:
 
 
 1. Create a folder with the name of top level verilog file in design directory.
@@ -176,3 +182,27 @@ This will create `config.tcl` file with default settings. We then modify the fil
 [here](https://github.com/rsnkhatri3/pllsoc/blob/main/openlane/config.tcl). The information about configuration variables can be found [here] 
 (https://github.com/efabless/openlane/blob/master/configuration/README.md). We have basically pointed the location of verilog and lef files 
 present in src directory in config.tcl.          
+
+6. Repeat the commands mentioned in step 5 till the bash window opens. In the bash window, the interactive flow is executed.
+
+                                 ./flow.tcl -design pll_soc -interactive
+
+7. Run the below mentioned commands sequentially.
+
+                                  package require openlane 0.9                                           //Setting up flow
+
+                                  prep -design pll_soc -overwrite
+                                  
+                                  
+                                  set lefs 	 [glob $::env(DESIGN_DIR)/src/*.lef]                     //The LEF file for macro
+
+                                  add_lefs -src $lefs
+                                  
+
+                                  run_synthesis                                                          //Synthesis
+                                   
+The output file can be found [here](https://github.com/rsnkhatri3/pllsoc/blob/main/openlane/results/synthesis/pll_soc.synthesis.v).
+
+                           
+                                  init_floorplan_or                                                      //Floorplanning
+The output DEF file can be found [here](https://github.com/rsnkhatri3/pllsoc/blob/main/openlane/results/floorplan/pll_soc.floorplan.def)

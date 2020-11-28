@@ -22,6 +22,9 @@
 
 * ##  [IO and PG PAD cells](https://github.com/rsnkhatri3/pllsoc#io-and-pg-pad-cells)
 
+* ## [Using Openlane for Synthesis and Floorplanning](https://github.com/rsnkhatri3/pllsoc/wiki#using-openlane-for-synthesis-and-floorplanning)
+
+
 
 
 

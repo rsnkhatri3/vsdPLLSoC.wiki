@@ -4,7 +4,7 @@
 # Table of Contents
 
 
-* ## Introduction
+* ## [Introduction](https://github.com/rsnkhatri3/pllsoc/wiki#introduction)
 
 * ##  [Testboard Schematic](https://github.com/rsnkhatri3/pllsoc#testboard-schematic)
 
@@ -142,6 +142,10 @@ The PAD cells used are listed below:
 
 
 ![](https://github.com/rsnkhatri3/pllsoc/blob/main/images/io_pg_cells.png)
+
+
+
+# Using Openlane for Synthesis and Floorplanning
 
 
 
